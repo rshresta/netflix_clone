@@ -1,0 +1,438 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&family=Poppins&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    color-scheme: dark;
+    font-family: poppins, sans-serif;
+}
+
+body {
+    background-color: black;
+}
+
+.main {
+    width: 100%;
+    height: 700px;
+    background-image: url(assats/images/bg.jpg);
+    background-position: center center;
+    background-size: max(1200px, 100%);
+    background-repeat: no-repeat;
+    position: relative;
+}
+
+.main .box {
+    height: 700px;
+    width: 100%;
+    opacity: 0.20;
+    position: absolute;
+    top: 0;
+    background-color: black;
+}
+
+nav {
+    max-width: 80vw;
+    justify-content: space-between;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    height: 100px;
+    position: relative;
+    gap: 20px;
+}
+
+nav img {
+    color: red;
+    width: 130px;
+    position: relative;
+    z-index: 10;
+}
+
+nav button {
+    position: relative;
+    z-index: 10;
+}
+
+.hero {
+    font-family: 'Martel Sans', sans-serif;
+    height: calc(100% - 100px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    color: white;
+    position: relative;
+    gap: 23px;
+    padding: 0 30px;
+    width: 45%;
+    margin: auto;
+}
+
+.hero > :nth-child(1) {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 1000;
+    font-size: 40px;
+    text-align: center;
+}
+
+.hero > :nth-child(2) {
+    font-weight: normal;
+    font-size: 16px;
+    font-weight: 400;
+    text-align: center;
+}
+
+.hero > :nth-child(3) {
+    font-weight: 400;
+    font-size: 16px;
+    text-align: center;
+}
+
+.separation {
+    height: 3px;
+    background-color: rgb(15, 0, 0);
+    position: relative;
+    z-index: 20;
+}
+
+.btn {
+    color: white;
+    padding: 4.5px 10px;
+    background-color: rgba(48, 48, 48, 0.24);
+    border: 1px solid white;
+    border-radius: 4px;
+    position: relative;
+    z-index: 10;
+}
+
+.red-btn1 {
+    font-family: poppins, sans-serif;
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 4.5px 20px;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.red-btn2 {
+    font-family: poppins, sans-serif;
+    transition: background-color 0.3s ease;
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 7px 20px;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.main input {
+    background-color: rgba(0, 0, 0, 0.741);
+    border: none;
+    padding: 8px 80px 5px;
+    border-radius: 4px;
+    font-size: 14px;
+    cursor: pointer;
+    border: 1px solid white;
+    color: rgb(255, 255, 255);
+}
+
+.input {
+    position: relative;
+    display: flex;
+    gap: 10px;
+}
+
+input::placeholder {
+    color: white;
+    font-size: 14px;
+}
+
+section {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    overscroll-behavior-inline: contain;
+    color-scheme: dark;
+    display: flex;
+    overflow-y: none;
+    overflow-x: auto;
+}
+
+.title {
+    font-size: 30px;
+    font-weight: 600;
+    color: white;
+    padding: 20px 0 0 50px;
+}
+
+.parent {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    grid-column-gap: 0px;
+    grid-row-gap: 0px;
+}
+
+.parent {
+    display: grid;
+    grid-template-columns: repeat(9, 1fr);
+    grid-template-rows: repeat(9, 1fr);
+    grid-column-gap: 0px;
+    grid-row-gap: 0px;
+}
+
+.div1 { grid-area: 2 / 2 / 5 / 5; }
+.div2 { grid-area: 6 / 2 / 9 / 5; }
+.div3 { grid-area: 2 / 6 / 5 / 9; }
+.div4 { grid-area: 6 / 6 / 9 / 9; }
+
+.faq {
+    height: 100vh;
+    width: 100%;
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.boxfaq {
+    margin: auto;
+    padding: 20px;
+    border: none;
+    color: white;
+    height: 200px;
+    width: 80%;
+    background-color: #2d2d2d;
+    margin: auto;
+    margin-top: 10px;
+}
+
+footer {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+    bottom: 4px;
+    height: 300px;
+    width: 100%;
+    background-color: black;
+    color: rgb(255, 255, 255);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.parent1 {
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    grid-column-gap: 0px;
+    grid-row-gap: 0px;
+}
+
+.lola1 { grid-area: 1 / 2 / 6 / 4; }
+.lola2 { grid-area: 1 / 4 / 6 / 6; }
+.lola3 { grid-area: 1 / 6 / 6 / 8; }
+.lola4 { grid-area: 1 / 8 / 6 / 10; }
+
+.lastbtn {
+    display: flex;
+    justify-content: last baseline;
+}
+
+.parent2 {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    grid-column-gap: 0px;
+    grid-row-gap: 0px;
+}
+
+.LASTGRID { grid-area: 4 / 2 / 6 / 2; }
+
+h4 {
+    font-weight: 100;
+}
+
+/* Media Queries - Added for responsiveness without changing your styles */
+@media (max-width: 768px) {
+    .main {
+        height: auto !important;
+        min-height: 100vh;
+    }
+
+    .main .box {
+        height: auto !important;
+        min-height: 100vh;
+    }
+
+    nav {
+        max-width: 95vw !important;
+        height: auto !important;
+        padding: 1rem;
+        gap: 1rem !important;
+        justify-content: space-between;
+    }
+
+    nav img {
+        width: 100px !important;
+    }
+
+    .hero {
+        width: 90% !important;
+        padding: 0 2rem !important;
+        gap: 1rem !important;
+        height: calc(100vh - 120px) !important;
+    }
+
+    .hero > :nth-child(1) {
+        font-size: 2.5rem !important;
+    }
+
+    .hero > :nth-child(2),
+    .hero > :nth-child(3) {
+        font-size: 1rem !important;
+    }
+
+    .main input {
+        padding: 0.75rem 1rem !important;
+        font-size: 0.95rem !important;
+        min-width: 200px;
+    }
+
+    .input {
+        flex-direction: column !important;
+        align-items: center;
+        gap: 0.5rem !important;
+        width: 100%;
+    }
+
+    .red-btn2 {
+        width: 100% !important;
+        padding: 0.75rem !important;
+    }
+
+    .title {
+        font-size: 1.8rem !important;
+        padding: 1rem 0 0 2rem !important;
+    }
+
+    .parent {
+        grid-template-columns: repeat(2, 1fr) !important;
+        grid-template-rows: repeat(2, 1fr) !important;
+        gap: 1rem !important;
+        padding: 0 2rem 1rem !important;
+    }
+
+    .div1 { grid-area: 1 / 1 / 3 / 3 !important; }
+    .div2 { grid-area: 3 / 1 / 5 / 3 !important; }
+    .div3 { grid-area: 5 / 1 / 7 / 3 !important; }
+    .div4 { grid-area: 7 / 1 / 9 / 3 !important; }
+
+    
+
+    .faq {
+        height: auto !important;
+        padding: 1rem !important;
+        gap: 0px;}}
+    .endtext{
+     
+            text-align: center;
+        }
+        .input{
+            display: flex;
+            align-items: center;
+        }
+
+@media screen and (max-width: 1300px) {
+
+    nav{
+        max-width: 90vw;
+    }
+
+    .first {
+        flex-wrap: wrap;
+    }
+
+    .secImg img {
+        width: 305px;
+    }
+
+    .secImg video {
+        width: 305px;
+    }
+
+    .hero> :nth-child(1) {
+        font-size: 32px;
+    }
+
+    .hero> :nth-child(2) {
+        font-size: 18px;
+    }
+
+    .hero> :nth-child(3) {
+        font-size: 18px;
+    }
+
+    .hero-buttons {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 16px;
+    }
+
+    .faq h2 {
+        text-align: center;
+        font-size: 32px;
+    }
+
+    footer {
+        max-width: 90vw;
+        padding: 75px 0;
+    }
+
+    .footer-item{
+        align-items: center;
+    }
+ 
+
+}
+
+
+
+@media screen and (max-width: 1300px) {
+
+    .footer {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 25px;
+    }
+}
+
+
+.footer a {
+    font-size: 14px;
+    color: white;
+}
+
+.footer-item {
+    display: flex;
+    flex-direction: column;
+    gap: 23px;
+}
+
+.input2{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+section{
+     scrollbar-width: none;
+}
